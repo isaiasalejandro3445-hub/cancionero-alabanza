@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  padding: 20px;
+}
+
+.contenedor {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #1e1e1e;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: #4da6ff;
+}
+
+.controles {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background-color: #2a2a2a;
+  color: white;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.controles input, .controles select {
+  flex: 1;
+}
+
+button {
+  background-color: #4da6ff;
+  color: #121212;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3385ff;
+}
+
+.btn-secundario {
+  background-color: #444;
+  color: white;
+}
+
+.btn-secundario:hover {
+  background-color: #555;
+}
+
+#formulario-nueva {
+  background-color: #252525;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #333;
+}
+
+#formulario-nueva.oculto {
+  display: none;
+}
+
+textarea {
+  font-family: 'Courier New', Courier, monospace;
+  resize: vertical;
+}
+
+.botones-form {
+  display: flex;
+  gap: 10px;
+}
+
+.info-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tono-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bloque-cancion {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  color: #ffd166;
+}

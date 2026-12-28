@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cancionero de Alabanza</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="contenedor">
+    <header>
+      <div class="header-top">
+        <h1>Cancionero de Alabanza</h1>
+        <div style="display: flex; gap: 8px;">
+          <button id="btn-exportar" class="btn-secundario">Copiar Respaldo</button>
+          <button id="btn-abrir-form">+ Agregar Canción</button>
+        </div>
+      </div>
+      <div class="controles">
+        <input type="text" id="buscador" placeholder="Buscar canción...">
+        <select id="selector-cancion"></select>
+      </div>
+    </header>
+
+    <section id="formulario-nueva" class="oculto">
+      <h3>Nueva Canción</h3>
+      <input type="text" id="nuevo-titulo" placeholder="Título (ej: Way Maker)">
+      <input type="text" id="nuevo-tono" placeholder="Tono base (ej: E, G, D#)">
+      <textarea id="nuevo-contenido" rows="6" placeholder="Escribí los acordes arriba y la letra abajo..."></textarea>
+      <div class="botones-form">
+        <button id="btn-guardar">Guardar Canción</button>
+        <button id="btn-cancelar" class="btn-secundario">Cancelar</button>
+      </div>
+    </section>
+
+    <main id="visor-cancion">
+      <div class="info-superior">
+        <h2 id="titulo-cancion"></h2>
+        <div class="tono-box">
+          <span>Tono: <strong id="tono-actual"></strong></span>
+          <button id="bajar-tono">-1/2</button>
+          <button id="subir-tono">+1/2</button>
+          <button id="btn-editar" class="btn-secundario">Editar</button>
+        </div>
+      </div>
+
+      <pre id="contenido-cancion" class="bloque-cancion"></pre>
+
+      <div id="caja-edicion" class="oculto">
+        <textarea id="editor-texto" rows="12" placeholder="Pegá acá los acordes y la letra..."></textarea>
+        <div class="botones-form" style="margin-top: 10px;">
+          <button id="btn-guardar-edicion">Guardar Cambios</button>
+          <button id="btn-cancelar-edicion" class="btn-secundario">Cancelar</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

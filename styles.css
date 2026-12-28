@@ -119,8 +119,9 @@ textarea {
 
 .bloque-cancion {
   font-family: 'Courier New', Courier, monospace;
-  font-size: 1.1rem;
-  line-height: 1.6;
-  white-space: pre-wrap;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  white-space: pre;
+  overflow-x: auto;
   color: #ffd166;
 }

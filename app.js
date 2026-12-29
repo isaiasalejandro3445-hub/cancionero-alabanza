@@ -2,331 +2,987 @@ const notas = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
 const mapaBemoles = { "Db": "C#", "Eb": "D#", "Gb": "F#", "Ab": "G#", "Bb": "A#" };
 
 const cancionesIniciales = [
-  {
-    "titulo": "[Rápida] 1. A dios dale gloria",
-    "tonoBase": "D",
-    "texto": "Intro:\nG                A      ( Em-F#m-Em-D-Bm-A )\nOh oh oh oh oh oh oh oh\n\nB       D              (Em-F#m-Em-D-Bm-A )\nOh oh oh oh oh oh oh oh\n\n Bm                              D\nLos reinos de este mundo se rendirán a ti mi Cristo\n  Bm                          D\ncuan irresistible es tu poder.\n Bm                      D\nEl día se acerca y todo ojo te va a ver\n           Bm           D\nRey de justicia regresarás\n\n        G                      D\nY tu belleza llenará toda la tierra\n         G                       D\nComo las aguas cubren todo el mar\n         G              A      Bm\nY tu belleza hoy transforma mi vida\n\nInstrumental: G           Em     Am      ( Em-F#m-Em-D-Bm-A )\n              B       D              (Em-F#m-Em-D-Bm-A )\n\n         Em           F#m            G\nY a medianoche se escucha un clamor\n               Em      F#m            G\nAhí viene el novio, ahí viene el novio"
-  },
-  {
-    "titulo": "[Rápida] 2. Abrenos los cielos",
-    "tonoBase": "G#",
-    "texto": "Tono: G#\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 3. Avivamiento",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 4. Alaba a Dios",
-    "tonoBase": "A",
-    "texto": "Tono: A\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 5. Celebrare",
-    "tonoBase": "B",
-    "texto": "Tono: B\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 6. Cristo eres hermoso",
+   {
+    "titulo": "[Rápida] A danzar",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Rápida] 7. Danzando",
-    "tonoBase": "Am",
-    "texto": "Tono: Am\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 8. Danzare",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 9. Está es la razón",
-    "tonoBase": "C#",
-    "texto": "Tono: C#\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 10. En el nombre de jesus",
+    "titulo": "[Rápida] A Dios Dale Gloria",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Rápida] 11. Entrelazados",
-    "tonoBase": "G",
-    "texto": "Tono: G\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 12. Fe",
-    "tonoBase": "Em",
-    "texto": "Tono: Em\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 13. Gozo",
-    "tonoBase": "A",
-    "texto": "Tono: A\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 14. Glorioso",
-    "tonoBase": "B",
-    "texto": "Tono: B\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 15. Glorioso dia",
-    "tonoBase": "G",
-    "texto": "Tono: G\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 16. Gracia Sublime",
-    "tonoBase": "G",
-    "texto": "Tono: G\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 17. Hay Jubilo",
-    "tonoBase": "G",
-    "texto": "Tono: G\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 18. Hay libertad",
-    "tonoBase": "F#m",
-    "texto": "Tono: F#m\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 19. Libre soy",
-    "tonoBase": "Bm",
-    "texto": "Tono: Bm\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 20. Los muros caerán",
-    "tonoBase": "Cm",
-    "texto": "Tono: Cm\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 21. Mi testimonio",
-    "tonoBase": "B",
-    "texto": "Tono: B\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 22. No puedo callar",
+    "titulo": "[Rápida] alaba 1",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Rápida] 23. No hay nadie",
+    "titulo": "[Rápida] alaba",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Rápida] 24. Padre de Luz",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 25. Popurri coritos",
-    "tonoBase": "Em",
-    "texto": "Tono: Em\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 26. Por siempre cantaré",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 27. Por siempre te alabaré",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 28. Santo",
+    "titulo": "[Rápida] cielo abierto",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Rápida] 29. Sea la luz",
-    "tonoBase": "G",
-    "texto": "Tono: G\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 30. Soy perdonado",
+    "titulo": "[Rápida] clamo a cristo",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Rápida] 31. Todo lo haces bien",
-    "tonoBase": "A",
-    "texto": "Tono: A\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 32. Vive",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 33. Vida tu me das",
-    "tonoBase": "F",
-    "texto": "Tono: F\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 34. Yo danzo en el rio",
-    "tonoBase": "G",
-    "texto": "Tono: G\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Rápida] 35. El fuego no se apagara",
+    "titulo": "[Rápida] coritos ",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Rápida] 36. Toda la noche sin parar / El señor es mi rey / Cristo no está muerto",
-    "tonoBase": "Dm",
-    "texto": "Tono: Dm\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 1. Aleluya",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 2. Amor sin condicion",
-    "tonoBase": "Em",
-    "texto": "Tono: Em\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 3. Dame a Cristo",
+    "titulo": "[Rápida] coritos 2",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 4. Deseo eterno / Eres mi plenitud",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 5. Digno",
-    "tonoBase": "D#",
-    "texto": "Tono: D# (Eb)\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 6. El fuego de tus ojos",
-    "tonoBase": "Gm",
-    "texto": "Tono: Gm\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 7. En Tu Presencia",
-    "tonoBase": "F#m",
-    "texto": "Tono: F#m\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 8. Hay un rey",
-    "tonoBase": "C#m",
-    "texto": "Tono: C#m\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 9. Hermoso momento",
+    "titulo": "[Rápida] coritos 3",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 10. La bondad de Dios",
-    "tonoBase": "A",
-    "texto": "Tono: A\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 11. La sunamita",
-    "tonoBase": "G#",
-    "texto": "Tono: G#\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 12. Llévame a la cruz",
-    "tonoBase": "A",
-    "texto": "Tono: A\n\n(Escribí acá los acordes y letra)"
-  },
-  {
-    "titulo": "[Lenta] 13. Mover tu corazón",
+    "titulo": "[Rápida] cristo eres hermoso",
     "tonoBase": "C",
     "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 14. Otra vez",
-    "tonoBase": "B",
-    "texto": "Tono: B\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] danzando en su presencia",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 15. Promesas",
-    "tonoBase": "A",
-    "texto": "Tono: A\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] danzando",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 16. Quien podrá",
-    "tonoBase": "G",
-    "texto": "Tono: G\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] danzare",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 17. Santo por siempre",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] danzo en el rio ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 18. Santo, una cosa",
-    "tonoBase": "D",
-    "texto": "Tono: D\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] dios de avivamiento",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 19. Si amen",
-    "tonoBase": "A#",
-    "texto": "Tono: A# (Bb)\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] El fuego no se apaga",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 20. Solo hay uno",
-    "tonoBase": "Gm",
-    "texto": "Tono: Gm\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] El vive",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 21. Vasijas rotas",
-    "tonoBase": "E",
-    "texto": "Tono: E\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] en el nombre de jesus",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 22. Yawhe",
-    "tonoBase": "Dm",
-    "texto": "Tono: Dm\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] en tu luz",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 23. Yeshua",
-    "tonoBase": "C#m",
-    "texto": "Tono: C#m\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] en tu rio",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 24. Gracias Dios",
-    "tonoBase": "D",
-    "texto": "Tono: D\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] En un rio",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 25. Toda lengua",
-    "tonoBase": "A",
-    "texto": "Tono: A\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] enganchado aniversario",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 26. Nuestra prioridad",
-    "tonoBase": "A",
-    "texto": "Tono: A\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] entrelazados 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 27. Declaro el nombre",
-    "tonoBase": "D",
-    "texto": "Tono: D\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] entrelazados",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 28. Es el",
-    "tonoBase": "A#",
-    "texto": "Tono: A#\n\n(Escribí acá los acordes y letra)"
+    "titulo": "[Rápida] ERES FIEL",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
   },
   {
-    "titulo": "[Lenta] 29. La atmósfera",
-    "tonoBase": "F#",
-    "texto": "Tono: F#\n\n(Escribí acá los acordes y letra)"
-  }
+    "titulo": "[Rápida] eres libre",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] esa es la razón 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] esa es la razón",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] fiesta en el desierto",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] Freedom",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] Glorioso dia",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] Glorioso",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] gozo(aunque lo llamen locura)",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] gozo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] gracia sublime",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] Grande y fuerte",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] hay  libertad",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] hay jubilo y danza",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] HAY VICTORIA",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] he decidido seguir a Cristo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] he decidido",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] hosanna",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] libre soy",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] llueve",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] lo que veo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] los muros caeran",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] me salvaste",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] mi gozo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] MI TESTIMONIO",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] Nadie",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] no hay de que temer",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] no puedo callar ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] Padre de luz",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] por siempre cantare",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] por siempre te alabare",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] promesas",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] quiero amarte cristo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] remolineando",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] sea la luz 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] sea la luz",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] siempre a tiempo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] Solo_de_ti_ProPresenter",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] soy perdonado",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] te doy gloria",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] toda la noche sin parar",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] toda lengua y toda nacion",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] todo lo haces bien",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] tu hijo soy",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] vamos a cantar",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] ven toma tu lugar",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] vive",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] ´por siempre cantare",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Rápida] Ábrenos los cielos",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] abba 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] acercame",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] agnus dei",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] agradecido estoy",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] al que esta sentado en el trno 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] al que esta sentado en el trno",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Aleluya",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] amamos tu presencia",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] amor sin condicion",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] anclado en la roca",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] aparto todo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] asi peleo mis batallas 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] cielo abierto",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] clamo a cristo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] como dijiste",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] como en el cielo 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] como en el cielo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] como la primera vez",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] como te amamos ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] como un fuedo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Construire mi vida en tu amor",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Construire mi vida",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] de tal manera",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] declaro el nombre de jesus",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] derramo el perfume",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] digno es el señor",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] digno(worthy)",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] dios de avivamiento",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] el fuego nunca duerme",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] en el nombre de jesus",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] en los brazos de papa",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] en tu presencia",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] enciende un fuego",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] entrelazados",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] eres libre",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ES EL ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] esa es la razón 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ESPACIO TE HARE",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] esta casa es su casa",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] esta cayendo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] fiesta en el desierto",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] fuego de tus ojos",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] fui seducido",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Glorioso dia",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] gracia sublime",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Gracias Cristo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Hay Momentos",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] hay un mover",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] hay un rey",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] he decidido",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] hermoso Dios",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] hermoso momento",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] hermoso nombre ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Jesús En El Centro - Solo hay Uno",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] la bondad de Dios 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] la bondad de dios",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] la sangre de jesus",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] la sunamita",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] llename",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] lo que necesito",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] me salvaste",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] mi gozo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] mi mirada",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] mi primer amor ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] mirenlo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] mover tu corazon",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] muestra tu gloria - la tierra canta",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] nada mas",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] No Hay Otro Nombre",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] no puedo callar ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] no soy esclavo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] no vamos a parar",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] nos rendimos de nuevo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] nuestra prioridad + se trata de ti + tumba las mesas",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] nuestra prioridad",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Océanos",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ofrenda - cristo yo te amo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] padre amado 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] padre nuestro",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] para que entre el rey",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] preciosa sangre",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] promesas",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Puro + Se trata de ti",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] que ruja el leon 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] que ruja el leon",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] que se abra el cielo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] quien mas",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Quien podra",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] quiero amarte cristo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] sannto una cosa",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] santo por siempre",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] se el primero",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] se entronado",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] sea la luz 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Si amen",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] si te tengo a ti lo tengo todo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] si tu presencia",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] siempre a tiempo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] solo hay uno",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Sublime Gracia - En el Monte Calvario",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] toda lengua y toda nacion",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] todo se trata de ti ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] toma tu lugar",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] tu amor no tiene fin 1",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] tu gracia me alcanzo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] tu hijo soy",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Tus Cuerdas de Amor",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Tú y solo tú",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] tú y sólo tú",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] Vasijas rotas",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ven a habitar",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ven espiritu ",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ven señor",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ven señorr",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] viento y Fuego",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] voy corriendo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] vuelvo a casa",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] way maker",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ya no soy esclavo",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] yawhe",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] yeshua",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] ´por siempre cantare",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+  {
+    "titulo": "[Lenta] É Tudo Sobre Você",
+    "tonoBase": "C",
+    "texto": "Tono: C\n\n(Escribí acá los acordes y letra)"
+  },
+
 ];
 let canciones = JSON.parse(localStorage.getItem("misCanciones")) || cancionesIniciales;
 let indiceActual = 0;

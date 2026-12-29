@@ -1,7 +1,6 @@
 const notas = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
 const mapaBemoles = { "Db": "C#", "Eb": "D#", "Gb": "F#", "Ab": "G#", "Bb": "A#" };
 
-const cancionesIniciales = [
  const cancionesIniciales = [
   {
     "titulo": "A Dios Dale Gloria",
@@ -368,7 +367,6 @@ const cancionesIniciales = [
     "tonalidad": "C",
     "texto": "NOS CONGREGAMOS HOY\nCON ANTICIPACIÓN\nCLAMÁNDOTE A TI\nDESEAMOS PRESENCIAR\nTU GLORIA Y MAJESTAD\nREVELADA  AQUÍ\nPOR TI ESTAMOS AQUÍ\nPOR TI ESTAMOS CANTANDO\nÁBRENOS LOS CIELOS\nQUEREMOS VERTE\nABRE LAS COMPUERTAS\nEL RÍO GLORIoSO DE TU CORAZÓN\nLLENANDO NUESTRA ADORACIÓN\nTU GLORIA PUEDO VER\nHOY HAS RESPLANDECER\nLOS ROSTROS QUE HAY AQUÍ\nDESCIENDE A ESTE LUGAR\nY MUESTRA TU VERDAD\nMIRAMOS HACIA TI\nMUESTRA, MUESTRa TU GLORIA\nMUESTRA, MUESTRA TU FUERZA\nMUESTRA, MUESTRA TU GLORIA DIOS"
   }
-];
 ];
 let canciones = JSON.parse(localStorage.getItem("misCanciones")) || cancionesIniciales;
 let indiceActual = 0;
